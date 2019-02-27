@@ -4,8 +4,6 @@ Autodetects and creates a valid config for lokinet and starts it (and will resta
 // no npm!
 const lokinet   = require('./lokinet');
 
-// reads ~/.loki/[testnet/]key
-
 //
 // start config
 //
