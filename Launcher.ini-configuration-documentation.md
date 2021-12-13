@@ -1,3 +1,5 @@
+launcher.ini can live in /etc/loki-launcher (or in the same directory as index.js)
+
 launcher options
 
 | key | type | required? | auto-detectable? | default value | description |
